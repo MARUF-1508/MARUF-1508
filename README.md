@@ -102,7 +102,7 @@ An exclusive brand showcase with Firebase authentication and a dedicated MERN se
 
 <p align="center">
   <a href="https://m-h-maruf.vercel.app/">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,html,css,react,nextjs,nodejs,express,mongodb,postgres,fastapi,tailwind,materialui,redux,reactnative,expo,vite,git,github,githubactions,docker,linux,bash,postman,figma,vercel,netlify,firebase&perline=8" alt="Technologies I use" />
+    <img src="./images/technologies.svg" width="560" alt="Technologies I use" />
   </a>
 </p>
 
@@ -110,11 +110,11 @@ An exclusive brand showcase with Firebase authentication and a dedicated MERN se
 
 ## 👀 Overview
 
-<div align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/m-h-maruf/">
-    <img align="right" src="./images/devCard.png" width="400" alt="M.H. Maruf's Dev Card" />
+    <img src="./images/poster.png" width="500" alt="M.H. Maruf — AI-focused full-stack developer skills poster" />
   </a>
-</div>
+</p>
 
 - 🎓 **Education:** BSc in Computer Science and Engineering, Jahangirnagar University
 - 💼 **Experience:** Instructor at CoderPals (2024–2025)
@@ -131,15 +131,15 @@ An exclusive brand showcase with Firebase authentication and a dedicated MERN se
 
 <p align="center">
   <a href="https://www.linkedin.com/in/m-h-maruf/" target="_blank">
-    <img height="75" src="https://i.postimg.cc/MTDhvYr1/linked-in.png" alt="LinkedIn" />
+    <img height="75" src="./images/connect/linkedin.png" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.facebook.com/MHMaruf1903/" target="_blank">
-    <img height="75" src="https://i.postimg.cc/L5QwV8SX/facebook.png" alt="Facebook" />
+    <img height="75" src="./images/connect/facebook.png" alt="Facebook" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:md.muktadirul.haque.maruf@gmail.com">
-    <img height="75" src="https://i.postimg.cc/NFjZTrWS/mail.png" alt="Email" />
+    <img height="75" src="./images/connect/mail.png" alt="Email" />
   </a>
 </p>
 
