@@ -1,5 +1,5 @@
 <a href="https://www.linkedin.com/in/m-h-maruf/">
-  <img src="./images/banner.gif" alt="M H Maruf — Web Developer" />
+  <img src="./images/banner.gif" alt="M H Maruf — AI-focused full-stack developer" />
 </a>
 
 ## 🚀 About Me
