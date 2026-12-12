@@ -78,7 +78,7 @@ Alongside building, I spent a year teaching kids the essentials of coding as an 
 
 A wellness platform providing personalized health insights and resources. Features a role-based medical camp management system integrated with Stripe.
 
-<img src="https://i.postimg.cc/RC79Kc26/health-hub.png" height="150" alt="Health Hub Preview" />
+<img src="./images/projects/health-hub.png" height="150" alt="Health Hub Preview" />
 
 ---
 
@@ -86,7 +86,7 @@ A wellness platform providing personalized health insights and resources. Featur
 
 A blog platform showcasing inspiring stories and user-specific content. Includes user-based actions and personalized interactions.
 
-<img src="https://i.postimg.cc/VLzwRJc7/creative-chronicles.png" height="150" alt="Creative Chronicles Preview" />
+<img src="./images/projects/creative-chronicles.png" height="150" alt="Creative Chronicles Preview" />
 
 ---
 
@@ -94,7 +94,7 @@ A blog platform showcasing inspiring stories and user-specific content. Includes
 
 An exclusive brand showcase with Firebase authentication and a dedicated MERN server. Elevate your style with curated collections.
 
-<img src="https://i.postimg.cc/ZKjSDJbJ/nexus.png" height="150" alt="NEXUS Preview" />
+<img src="./images/projects/nexus.png" height="150" alt="NEXUS Preview" />
 
 ---
 
